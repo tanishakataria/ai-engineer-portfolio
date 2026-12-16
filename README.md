@@ -2,7 +2,7 @@
 
 Four independently testable portfolio demonstrations in a shared Python/FastAPI project. This is a **new demonstration implementation**, not a record of prior employment, deployments or production usage.
 
-[View verified sample API outputs](demo/sample-output.json).
+[Watch the 50-second demo video](demo/AI_Engineer_Portfolio_Demo.mp4) · [View verified sample API outputs](demo/sample-output.json).
 
 ## Quick start
 
