@@ -1,0 +1,9 @@
+Expense reimbursement policy: Employees should submit receipts within 30 days of the purchase date. A manager must approve reimbursement requests above PKR 25,000.
+
+Invoice processing: Every invoice should include the vendor name, invoice number, invoice date, currency, line items, subtotal, tax, and total. Duplicate invoices must be flagged by vendor and invoice number before payment.
+
+Data retention policy: Financial records must be stored in restricted-access systems. This sample organization retains financial records for seven years as an internal policy; consult applicable regulations before using this operationally.
+
+Month-end closing checklist: Reconcile bank statements, validate open invoices, review accrued expenses, and obtain reviewer approval before closing the ledger.
+
+Customer communication: If an invoice is incomplete, request the missing fields from the vendor. Never send confidential customer records to an external service without authorization.

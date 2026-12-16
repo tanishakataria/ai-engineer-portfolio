@@ -1,0 +1,88 @@
+{
+  "rag": {
+    "answer": "Expense reimbursement policy: Employees should submit receipts within 30 days of the purchase date. A manager must approve reimbursement requests above PKR 25,000.",
+    "sources": [
+      {
+        "source": "firm_policy.txt",
+        "text": "Expense reimbursement policy: Employees should submit receipts within 30 days of the purchase date. A manager must approve reimbursement requests above PKR 25,000.",
+        "score": 0.1512
+      },
+      {
+        "source": "firm_policy.txt",
+        "text": "Customer communication: If an invoice is incomplete, request the missing fields from the vendor. Never send confidential customer records to an external service without authorization.",
+        "score": 0.0803
+      }
+    ],
+    "mode": "offline extractive"
+  },
+  "chat": {
+    "first": {
+      "answer": "An AI agent combines a model, tools, and a control loop to work toward a goal. Add human approval for consequential actions.",
+      "turns": 1,
+      "mode": "offline"
+    },
+    "second": {
+      "answer": "Your last message was: What is an AI agent?",
+      "turns": 2,
+      "mode": "offline"
+    }
+  },
+  "ml": {
+    "metrics": {
+      "accuracy": 0.9210526315789473,
+      "train_records": 112,
+      "test_records": 38,
+      "classes": [
+        "setosa",
+        "versicolor",
+        "virginica"
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          2,
+          11
+        ]
+      ]
+    },
+    "prediction": {
+      "predictions": [
+        {
+          "label": "setosa",
+          "confidence": 0.9811,
+          "probabilities": {
+            "setosa": 0.9811,
+            "versicolor": 0.0189,
+            "virginica": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "events": {
+    "member_create_status": 403,
+    "member_create_response": {
+      "detail": "Admin access required"
+    },
+    "registered_events": {
+      "events": [
+        {
+          "id": 1,
+          "title": "AI Automation Workshop",
+          "date": "2027-01-15",
+          "registered": 1
+        }
+      ]
+    }
+  }
+}
