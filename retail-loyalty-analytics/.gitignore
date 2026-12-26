@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/*.csv
+outputs/ledger.csv
+outputs/normalized_transactions.csv
+outputs/reconciliation.csv
