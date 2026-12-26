@@ -1,0 +1,8 @@
+Normalized events: 761; exact duplicate rows removed: 3.
+Settlement exceptions: 6 out of 762 union event keys.
+Exceptions by type: {'field_mismatch': 4, 'missing_settlement': 1, 'unexpected_settlement': 1}.
+Comparison holds the transaction history and redemption requests fixed.
+Synthetic data: not evidence of actual customer behavior, retailer revenue, fraud, or causal effects.
+Reporting uses event date and USD cents; partial returns reverse only net order value.
+Customer counts are channel-specific and are not additive across channels.
+October may include early November follow-up events; the final month is partial.
