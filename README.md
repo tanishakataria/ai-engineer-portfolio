@@ -4,6 +4,10 @@ Four independently testable portfolio demonstrations in a shared Python/FastAPI 
 
 [Watch the 50-second demo video](demo/AI_Engineer_Portfolio_Demo.mp4) · [View verified sample API outputs](demo/sample-output.json).
 
+## Retail & payments data science
+
+[Explore the Retail Loyalty & Payments Analytics portfolio](retail-loyalty-analytics/README.md): rewards-rule simulation, SQL settlement reconciliation and an interactive monthly program dashboard, using reproducible synthetic transactions.
+
 ## Quick start
 
 Requires Python 3.11+.
