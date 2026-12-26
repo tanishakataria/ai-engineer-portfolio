@@ -1,0 +1,15 @@
+/*
+Theme Name: Harbor Studio
+Description: Responsive portfolio/service business theme built for WordPress.
+Version: 1.0.0
+Author: Tanisha Kataria
+Text Domain: harbor-studio
+*/
+:root{--ink:#173438;--muted:#5e7474;--accent:#126e64;--cream:#f5f4ee;--line:#dce4dc;--white:#fff;box-sizing:border-box}
+*,*::before,*::after{box-sizing:inherit}body{margin:0;font-family:system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+a{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #d28b38;outline-offset:2px}
+.wrap{max-width:1120px;padding:0 24px;margin:auto}.site-header{background:white;border-bottom:1px solid var(--line)}.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.3rem;font-weight:800;text-decoration:none;color:var(--ink)}.brand img{max-height:56px;width:auto}.nav-menu,.nav-menu ul{list-style:none;padding:0;display:flex;gap:21px;flex-wrap:wrap;margin:0}.nav-menu a{text-decoration:none;font-weight:600}.skip-link{position:absolute;left:-999px}.skip-link:focus{left:16px;top:16px;background:white;padding:8px;z-index:10}
+.hero{padding:76px 0 64px;background:linear-gradient(130deg,#eef2e8,#d9eee7)}.hero h1{font-size:clamp(2.3rem,6vw,4.7rem);line-height:1.05;letter-spacing:-.055em;max-width:840px;margin:0 0 22px}.hero p{max-width:680px;font-size:1.2rem;color:var(--muted)}.button,button,input[type=submit]{display:inline-block;background:var(--accent);border:0;color:white;font:inherit;font-weight:700;padding:12px 22px;text-decoration:none;border-radius:6px;cursor:pointer}
+.section{padding:52px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:23px;overflow:hidden}.card h2,.card h3{line-height:1.25}.card img,.entry img{max-width:100%;height:auto;border-radius:8px}.entry{max-width:820px;margin:auto}.entry h1{font-size:clamp(2rem,4vw,3.3rem);line-height:1.15}.entry iframe{max-width:100%}.content-title{margin-top:0}.footer{padding:35px 0;background:var(--ink);color:white}.footer a{color:white}
+label{display:block;font-weight:600;margin:10px 0 4px}input:not([type=submit]),textarea{font:inherit;border:1px solid #b9cbc6;background:white;padding:10px;border-radius:5px;width:100%;max-width:660px}textarea{min-height:120px}.hp-notice{color:var(--accent)}.hp-error{color:#a32121}
+@media(max-width:760px){.header-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:16px 0;gap:8px}.nav-menu,.nav-menu ul{gap:12px}.grid{grid-template-columns:1fr}.hero{padding:52px 0}.section{padding:35px 0}}
