@@ -8,6 +8,10 @@ Four independently testable portfolio demonstrations in a shared Python/FastAPI 
 
 [Explore the Retail Loyalty & Payments Analytics portfolio](retail-loyalty-analytics/README.md): rewards-rule simulation, SQL settlement reconciliation and an interactive monthly program dashboard, using reproducible synthetic transactions.
 
+## PHP & WordPress web development
+
+[Explore the new Web Development Portfolio](web-development-portfolio/README.md): responsive custom WordPress theme, inquiry-management plugin with authenticated REST endpoints, and standalone PHP/MySQL inquiry manager. These are AI-assisted source demonstrations; runtime testing is pending.
+
 ## Quick start
 
 Requires Python 3.11+.
