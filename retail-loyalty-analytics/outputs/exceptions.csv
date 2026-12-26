@@ -1,0 +1,7 @@
+event_id,event_date,channel,expected_customer,settled_customer,expected_amount,settled_amount,expected_points,settled_points,expected_balance,settled_balance,status,customer_mismatch,amount_mismatch,points_mismatch,balance_mismatch
+E00140,2026-08-02,register,C051,C051,0.0,100.0,-200.0,-200.0,189.0,189.0,field_mismatch,0.0,1.0,0.0,0.0
+E00286,2026-08-03,register,C023,,22661.0,,453.0,,453.0,,missing_settlement,,,,
+E00427,2026-08-01,online,C016,C016,9529.0,9529.0,190.0,202.0,190.0,190.0,field_mismatch,0.0,0.0,1.0,0.0
+E00429,2026-08-02,register,C026,C026,5447.0,5447.0,108.0,108.0,108.0,125.0,field_mismatch,0.0,0.0,0.0,1.0
+E00721,2026-08-02,app,C017,C999,8411.0,8411.0,168.0,168.0,168.0,168.0,field_mismatch,1.0,0.0,0.0,0.0
+E_ORPHAN,,unknown,,C001,,1000.0,,20.0,,20.0,unexpected_settlement,,,,
